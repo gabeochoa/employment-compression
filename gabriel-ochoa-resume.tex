@@ -1,8 +1,8 @@
 % Start a document with the here given default font size and paper size.
-\documentclass[11pt]{article}
+\documentclass[10pt]{article}
 
 % Set the page margins.
-\usepackage[a4paper,margin=0.5in]{geometry}
+\usepackage[a4paper,margin=0.5in,top=0.4in,bottom=0.35in]{geometry}
 
 % Setup the language.
 \usepackage[english]{babel}
@@ -12,6 +12,8 @@
 \usepackage{resume}
 
 \usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
 
 % Enable multi column
 \usepackage{multicol}
@@ -45,60 +47,60 @@
 
 \roottitle{Experience}
 
-\spacedhrule{0.2em}{0.2em}  % a horizontal line with some vertical spacing before and after
+\spacedhrule{-0.35em}{0.75em}  % a horizontal line with some vertical spacing before and after
 
 \headedsection  % sets the header for the section and includes any subsections
 {\href{http://www.about.fb.com/}{Meta}}
 {New York, New York}
 {
     \headedsubsection
-    {tech lead - FB Fan Funded Monetization }
+    {Tech Lead - FB Fan Funding (Subscriptions \& Stars)}
     {Aug 2023 - Present}
     {
         \begin{itemize}
-            \item Led a team that grew subscriptions 5x (72\% YoY) to over \$100 million annually 
-            \item Architected a system enabling offering multiple tiers, resulting in  +6\% yearly payouts to creators
-            \item Unlocked subscriber-only Stories, growing creator payouts by 8\%
-            \item Introduced polling to Reels and VOD, increasing views, comments, and boosting videos published by over 2\%
-            \item Developed AR Gifting features, growing monetary tips to participating creators by 60\%
-       
+            \item Tech Lead for Facebook's creator fan-funding products, leading a team of 12 engineers; grew paid subscriptions 5x and creator payouts 2.6x since 2023
+            \item Rewrote the Subscriptions platform to support Multi-Tier Subscriptions (up to 4 tiers) with new price options and new benefits; \textasciitilde{}6\% of topline payout through non-base tiers, resulting in an 11\% median creator payout lift
+            \item Expanded Facebook Subscriptions across 15 new markets in Asia, Africa, and Europe (38 to 53 countries), managing regional privacy, legal, and staged anti-fraud rollouts to onboard 1.8M+ creators and drive \textasciitilde{}5\% of total subscriptions
+            \item Shipped unified mobile/web checkout and simplified terms (+9.2\% new subscriptions), and Sales (3.5\% of new subscriptions)
+            \item AI-Native Engineering: Built and product-own a native macOS AI-agent desktop client for orchestrating agents across models, harnesses, and company tooling---1,300+ internal users, 19 contributing engineers, reviewing all pull requests; ran agentic-engineering workshops for \textasciitilde{}1,000 attendees
+            \item Mentored 45+ engineers over 7 years at Meta, including 5 interns; every intern received a return offer and rejoined the company
         \end{itemize}
     }
     \headedsubsection
-    {tech lead - FB Live Community Experience}
+    {Tech Lead - FB Live Community Experience}
     {Aug 2022 - Aug 2023}
     {
         \begin{itemize}
-            \item Lead for team of 13 creating Facebook Live interactive features
-            \item Invented a system for interactive stickers that overlay on live videos [Patent Pending]
-            \item Increased Live creator retention (L28) by 23\% for priority cohorts
+            \item Lead for team of 13 creating Facebook Live interactive features; increased Live creator retention (L28) by 23\% for priority cohorts
+            \item Invented a system for interactive stickers that overlay on live videos [U.S. Patent 12,604,056]
+            \item Shipped Haptic Stars (+5.8\% Star events) and AR Gifting (+65\% payout for recipients), and ran 10+ viewer-engagement experiments including Comment Cover (-12\% low-quality comment views)
         \end{itemize}
     }
     \headedsubsection
-    {tech lead - FB Live Viewer Experience}
+    {Tech Lead - FB Audio Hub}
+    {Apr 2021 - Aug 2021}
+    {
+        \begin{itemize}
+            \item First engineer on Facebook's Audio Hub, a 0-to-1 exploration surface for podcasts, Live Audio Rooms, and Soundbites; grew the team to 8 engineers, built the cross-platform (iOS, Android, Web) discovery surface aggregating and ranking audio from three product teams, launched August 2021 with coverage in \href{https://www.engadget.com/facebook-audio-content-hub-live-audio-rooms-podcasts-170633543.html}{Engadget} and \href{https://techcrunch.com/2021/10/11/facebook-launches-a-audio-hub-in-the-u-s-for-podcasts-live-audio-and-short-form-clips/}{TechCrunch}
+        \end{itemize}
+    }
+    \headedsubsection
+    {Tech Lead - FB Live Viewer Experience}
     {May 2020 - Aug 2022}
     {
         \begin{itemize}
-            \item Led 7 engineers building Facebook Live consumption features
-            \item 
-                \href{https://techcrunch.com/2021/12/09/meta-rolls-out-a-suite-of-new-features-and-discovery-tools-for-facebook-live-creators}{Techcrunch: }
-                "Meta rolls out a suite of new features for Facebook Live creators"
-            \item 
-                \href{https://www.engadget.com/facebook-audio-content-hub-live-audio-rooms-podcasts-170633543.html}
-                {Engadget: }
-                ``Facebook launches an `Audio' hub in the US''
-            \item Grew viewership and interactions for notable verticals (Young Adults and Lifestyle viewers)
-            \item Strengthed FB Live's value through features that increased topline FB sessions and MAP
-            \item Increased live poll usage by 56\% through in-product education, simplified flows, and mobile support
+            \item Led 7 engineers building Facebook Live consumption features; coverage in \href{https://techcrunch.com/2021/12/09/meta-rolls-out-a-suite-of-new-features-and-discovery-tools-for-facebook-live-creators}{TechCrunch}
+            \item Shipped Live Badge (+750K daily viewers watching 1+ minute, +430K hours of watch time) and SEO improvements (+15.4\% sessions, +17.5\% session time)
+            \item Overhauled Live Polls across iOS, Android, and Web: +266\% poll creates/day and +107\% publishes/day
         \end{itemize}
     }
     \headedsubsection
-    {senior eng - FB Live Discovery / Destination} 
+    {Senior Engineer - FB Live Discovery / Destination} 
     {July 2019 - May 2020}
     {
         \begin{itemize}
-            \item Built features to help users find and explore live content on facebook 
-            \item {\href{http://www.facebooklive.com/}{facebooklive.com}}: contributed to 20\% of global web live watchtime
+            \item Built Live Destination for finding live content on Facebook; grew watch time 4x to 600K hours/day
+            \item Built Quick Promotions driving 26M hours of Live watch time at 10--14\% click-through; {\href{http://www.facebooklive.com/}{facebooklive.com}} contributed 20\% of global web live watchtime
         \end{itemize}
 
     }
@@ -109,40 +111,21 @@
 {New York, New York}
 {
     \headedsubsection
-    {senior software engineer - Network Surveillance Automation}
+    {Senior Software Engineer - Network Surveillance Automation}
     {June 2016 - June 2019}
     {
         \begin{itemize}
-            \item Lead Engineer on a fullstack persistent REST key/value store for configuration of network devices
-            \item Ingested data produced by various network teams (\textasciitilde{}1.5 million POSTs \& 15GB / day)
-            \item Used by teams across infrastructure through GUI or API (\textasciitilde{}3 million GETs / day)
+            \item Lead engineer on a fullstack persistent REST key/value store for network device configuration, ingesting \textasciitilde{}1.5 million POSTs \& 15GB/day and serving \textasciitilde{}3 million GETs/day to infrastructure teams via GUI and API
             \item Created a framework to allow NetEng to alarm on state/config of deployed devices
         \end{itemize}
     }
 
-    \headedsubsection
-    {software engineering intern - \href{https://www.bloomberg.com/professional/product/vault/}{Vault - Financial Data Management}}
-    {Summer 2015}
-    {
-        \begin{itemize}
-            \item Researched, Tested and Implemented C++ and Java API for an Accumulo DataBase
-        \end{itemize}
-    }
 }
 
-\headedsection  % sets the header for the section and includes any subsections
-{\href{http://www.binghamton.edu/index.php}{Binghamton University, State University of New York}}
-{Binghamton, New York}
-{
-    \headedsubsection
-    {teaching assistant cs140 - Programming with Objects}
-    {Fall 2013 \& Spr 2014}
-    {
-    }
-}
+\vspace{-0.6em}
 \roottitle{Education}
 
-\spacedhrule{0.2em}{0.2em}  % a horizontal line with some vertical spacing before and after
+\spacedhrule{-0.35em}{0.35em}  % a horizontal line with some vertical spacing before and after
 
 \headedsection
 {\href{http://www.binghamton.edu/index.php}{Binghamton University, State University of New York}}
@@ -152,45 +135,46 @@
     {Sept 2012 - May 2016}
     {}
 }
+\vspace{-0.8em}
 \roottitle{Skills}
-\spacedhrule{0.2em}{0.2em}  % a horizontal line with some vertical spacing before and after
+\spacedhrule{-0.35em}{0.75em}  % a horizontal line with some vertical spacing before and after
 
 \inlineskillsection  % special section that has an inline skiller with a 'hanging' paragraph
 {Programming languages:}
-{ Hack, C++, Python, Swift, Java, C\#, JavaScript, C }
+{ C++, Hack, TypeScript/JavaScript, Python, Swift, SQL, Objective-C++ }
 
 \inlineskillsection  
 {Frameworks / Libraries:}
-{ React, Raylib, Django/Flask, SwiftUI, P5.js, OpenGL}
+{ Raylib, OpenGL, React, Next.js, GraphQL/Relay, SwiftUI, AppKit }
 
 \inlineskillsection  
 {Tools:}
-{ git(hub), claude code, Figma, Phabricator }
+{ Git, Claude Code, Cursor, Pi, Muse, AI agent harnesses and skills, Xcode, CMake, Figma }
 
 % \inlineskillsection
 % {Human Languages:}
 % {English (Native), Spanish(Elem.), Korean(Elem.), Mandarin Chinese (Beginner)}
 
-% \roottitle{Personal Projects}
+\roottitle{Personal Projects}
 
-% \spacedhrule{0.2em}{0.2em}  % a horizontal line with some vertical spacing before and after
-% \projects
-% {{\href{https://github.com/gabeochoa/pharmasea}{Pub Panic!}} }{2021-present}
-% {
-%     \begin{itemize}[label={}]
-%         \setlength\itemsep{.005ex}
-%         \item{Online 3d co-op bartending game. (C++, Python, and raylib.)}
-%     \end{itemize}
-% }
+\spacedhrule{-0.35em}{0.75em}  % a horizontal line with some vertical spacing before and after
+\projects
+{{\href{https://choicehoney.games}{choicehoney games}} }{2025-present}
+{
+    \begin{itemize}[label={}]
+        \setlength\itemsep{.005ex}
+        \item{Independent game studio. Designing and building \textit{Drawn to Scale}, a first-person land-surveying game (Steam, demo January 2027), and \textit{Mailboy}; shipping builds, store presence, telemetry dashboards, and a daily short-form video pipeline.}
+    \end{itemize}
+}
 
-% \projects
-% {{\href{https://github.com/gabeochoa/afterhours}{afterhours}} }{2024-present}
-% {
-%     \begin{itemize}[label={}]
-%         \setlength\itemsep{.005ex}
-%         \item{Template based ECS (Entity Component System) framework. (C++)}
-%     \end{itemize}
-% }
+\projects
+{{\href{https://github.com/gabeochoa/afterhours}{afterhours}} }{2024-present}
+{
+    \begin{itemize}[label={}]
+        \setlength\itemsep{.005ex}
+        \item{Template based ECS (Entity Component System) framework. (C++)}
+    \end{itemize}
+}
 
 
 % \projects

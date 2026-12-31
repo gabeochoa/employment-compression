@@ -127,11 +127,10 @@
 
 % it seems not to work when simply using \parindent...
 \newlength{\newparindent}
-\addtolength{\newparindent}{\parindent}
+\setlength{\newparindent}{0pt}
 
 % a double \parindent...
 \newlength{\doubleparindent}
-\addtolength{\doubleparindent}{\parindent}
 \addtolength{\doubleparindent}{\parindent}
 
 % indentsection style, used for sections that aren't already in lists
